@@ -13,6 +13,13 @@ Welcome to the gitbook wiki!
 4. Install MarkdownPad2 (Optional)
 - http://markdownpad.com/
 
-## II. How to migrate word doc to gitbook markdown
-1. 
+## II. How to migrate and create a new gitbook project on github
+1. create an github project
 
+2. convert docx to markdown
+```
+pandoc -f docx -t markdown_strict --extract-media . -o tjesmgr.md "Using tjesmgr JCL SCAN (JEM).docx"
+```
+3. create a new gitbook project and copy and paste the markdown data
+
+4. do a save and push it to the github repository 
