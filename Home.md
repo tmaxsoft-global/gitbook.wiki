@@ -21,5 +21,6 @@ Welcome to the gitbook wiki!
 pandoc -f docx -t markdown_strict --extract-media . -o tjesmgr.md "Using tjesmgr JCL SCAN (JEM).docx"
 ```
 3. create a new gitbook project and copy and paste the markdown data
+- try to split the markdown data into multiple pages for the performance
 
 4. do a save and push it to the github repository 
